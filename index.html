@@ -165,6 +165,8 @@ button{cursor:pointer}
 .ai-mini .h{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;margin-bottom:4px}
 .ai-mini .b{font-size:12px;color:#c8c0b0;line-height:1.6}
 </style>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
 <div class="app"><main class="main">
@@ -1876,5 +1878,6 @@ swA.addEventListener("click",()=>{swA.classList.toggle("on");auto=swA.classList.
 
 renderSessions(); loadAll(); timer=setInterval(loadAll,30000); setInterval(renderSessions,30000);
 </script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");</script>
 </body>
 </html>
